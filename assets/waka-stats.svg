@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="348" viewBox="0 0 495 348" role="img" aria-label="WakaTime: 16 hrs 20 mins coding time in the last 7 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="348" viewBox="0 0 495 348" role="img" aria-label="WakaTime: 13 hrs 27 mins coding time in the last 7 days">
 <style>
   text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
   .card { fill: #ffffff; stroke: #d0d7de; }
@@ -17,11 +17,11 @@
 </style>
 <rect x="0.5" y="0.5" width="494" height="347" rx="12" class="card"/>
 <text class="eyebrow" x="24" y="34">Coding time</text>
-<text class="total" x="24" y="68">16 hrs 20 mins</text>
+<text class="total" x="24" y="68">13 hrs 27 mins</text>
 <text class="sub" x="471" y="68" text-anchor="end">last 7 days</text>
-<text class="name" x="24" y="104">Text</text><text class="meta" x="471" y="104" text-anchor="end">4 hrs 49 mins  ·  28.9%</text><rect class="track" x="24" y="114" width="447" height="8" rx="4"/><rect x="24" y="114" width="129.3" height="8" rx="4" fill="#4f8cff"/>
-<text class="name" x="24" y="152">Jupyter</text><text class="meta" x="471" y="152" text-anchor="end">3 hrs 37 mins  ·  21.7%</text><rect class="track" x="24" y="162" width="447" height="8" rx="4"/><rect x="24" y="162" width="97.0" height="8" rx="4" fill="#a371f7"/>
-<text class="name" x="24" y="200">TeX</text><text class="meta" x="471" y="200" text-anchor="end">2 hrs 36 mins  ·  15.6%</text><rect class="track" x="24" y="210" width="447" height="8" rx="4"/><rect x="24" y="210" width="69.7" height="8" rx="4" fill="#2ea98f"/>
-<text class="name" x="24" y="248">Markdown</text><text class="meta" x="471" y="248" text-anchor="end">2 hrs 17 mins  ·  13.8%</text><rect class="track" x="24" y="258" width="447" height="8" rx="4"/><rect x="24" y="258" width="61.5" height="8" rx="4" fill="#f0883e"/>
-<text class="name" x="24" y="296">TypeScript</text><text class="meta" x="471" y="296" text-anchor="end">1 hr 18 mins  ·  7.8%</text><rect class="track" x="24" y="306" width="447" height="8" rx="4"/><rect x="24" y="306" width="34.8" height="8" rx="4" fill="#e5534b"/>
+<text class="name" x="24" y="104">Text</text><text class="meta" x="471" y="104" text-anchor="end">4 hrs 19 mins  ·  31.2%</text><rect class="track" x="24" y="114" width="447" height="8" rx="4"/><rect x="24" y="114" width="139.5" height="8" rx="4" fill="#4f8cff"/>
+<text class="name" x="24" y="152">Jupyter</text><text class="meta" x="471" y="152" text-anchor="end">3 hrs 37 mins  ·  26.2%</text><rect class="track" x="24" y="162" width="447" height="8" rx="4"/><rect x="24" y="162" width="116.9" height="8" rx="4" fill="#a371f7"/>
+<text class="name" x="24" y="200">Markdown</text><text class="meta" x="471" y="200" text-anchor="end">2 hrs 12 mins  ·  15.9%</text><rect class="track" x="24" y="210" width="447" height="8" rx="4"/><rect x="24" y="210" width="71.1" height="8" rx="4" fill="#2ea98f"/>
+<text class="name" x="24" y="248">TeX</text><text class="meta" x="471" y="248" text-anchor="end">1 hr 36 mins  ·  11.7%</text><rect class="track" x="24" y="258" width="447" height="8" rx="4"/><rect x="24" y="258" width="52.1" height="8" rx="4" fill="#f0883e"/>
+<text class="name" x="24" y="296">textmate</text><text class="meta" x="471" y="296" text-anchor="end">38 mins  ·  4.7%</text><rect class="track" x="24" y="306" width="447" height="8" rx="4"/><rect x="24" y="306" width="20.8" height="8" rx="4" fill="#e5534b"/>
 </svg>
