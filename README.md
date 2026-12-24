@@ -28,6 +28,6 @@ I'm passionate about exploring the intersection of **machine learning**, **data 
 
 <!--START_SECTION:waka-->
 
-<img src="assets/waka-stats.svg" alt="WakaTime, total 2 hrs 56 mins: Markdown 1 hr 14 mins, Text 37 mins, Jupyter 36 mins, JSON 26 mins, Other 25 mins" width="495">
+<img src="assets/waka-stats.svg" alt="WakaTime, total 2 hrs 23 mins: Markdown 1 hr 14 mins, Text 37 mins, JSON 26 mins, Other 25 mins, Jupyter 3 mins" width="495">
 
 <!--END_SECTION:waka-->
